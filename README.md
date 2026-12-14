@@ -1,4 +1,7 @@
-![Prism Webview project banner](assets/readme-banner.webp)
+<picture>
+  <source srcset="assets/readme-banner.webp" type="image/webp">
+  <img src="assets/readme-banner.png" alt="Prism Webview project banner">
+</picture>
 
 # Prism IDE webview host
 
@@ -34,4 +37,4 @@ Installation can fetch a package and write local dependencies. The checker reads
 
 ## Publication boundary
 
-The [CNAME](CNAME) identifies the dedicated hosting origin. The Pages workflow deploys the repository on pushes to `main`; it does not qualify pull requests. The [checker](tools/check.mjs) protects the label-named content directories. Do not modify an existing version directory in place. The README and its presentation assets are not part of any versioned webview frame. No license grant, new webview version, or deployment is established by this documentation update.
+The [CNAME](CNAME) identifies the dedicated hosting origin. The Pages workflow qualifies pull requests without publication and deploys only the committed label directories, `CNAME` and `.nojekyll` on pushes to `main`. The repository-only README, artwork, governance files, tools and installed dependencies are excluded from the public artifact. To qualify that exact serving surface locally after installing the pinned dependency, run `bash tools/qualify-pages.sh "$PWD/../webview-pages-test"` with a fresh output directory. The [checker](tools/check.mjs) protects the label-named content directories. Do not modify an existing version directory in place. The README and its presentation assets are not part of any versioned webview frame. No license grant, new webview version, or deployment is established by this documentation update.

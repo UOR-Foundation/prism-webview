@@ -1,0 +1,3 @@
+# Repository governance
+
+Apply the [Foundation governance framework](https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md) and [standards](https://github.com/UOR-Foundation/.github/blob/main/STANDARDS.md). This repository hosts the isolated Prism IDE webview origin. Existing webview identity and integrity requirements are preserved. Governance changes proceed by scoped pull request, with exact-revision evidence and applicable review. Repository-specific appointments, tier and licensing are not established by this alignment; do not invent them. Publication authority is distinct from pull-request qualification. See [verification](VERIFICATION.md) and [architecture](ARCHITECTURE_INDEX.md).
